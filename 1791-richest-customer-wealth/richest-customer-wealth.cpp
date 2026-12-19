@@ -5,9 +5,10 @@ public:
        for(int i=0;i<accounts.size();i++){
         int sum=0;
         for(int j=0;j<accounts[i].size();j++){
-            sum=sum+accounts[i][j];   
+             sum +=accounts[i][j];
+            maxwealth =max(sum,maxwealth);
         }
-       maxwealth=max(sum,maxwealth);
-       }   return maxwealth;
+       }
+       return maxwealth;
     } 
 };
